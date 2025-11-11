@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <model name="fence">
+    <static>true</static>
+    <link name="link">
+      <visual name="fence_visual">
+        <geometry><box><size>5 0.1 0.5</size></box></geometry>
+        <material><diffuse>0.6 0.4 0.2 1</diffuse></material>
+      </visual>
+    </link>
+  </model>
+</sdf>

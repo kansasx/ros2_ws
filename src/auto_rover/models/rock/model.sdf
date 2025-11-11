@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+  <model name="rock">
+    <static>true</static>
+    <link name="link">
+      <visual name="rock_visual">
+        <geometry>
+          <sphere><radius>0.3</radius></sphere>
+        </geometry>
+        <material><diffuse>0.4 0.3 0.2 1</diffuse></material>
+      </visual>
+    </link>
+  </model>
+</sdf>

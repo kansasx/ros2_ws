@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="farm">
+
+    <!-- === PHYSICS: Required type attribute === -->
+    <physics name="1ms" type="gz-physics-dartsim">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <!-- === LIGHTING === -->
+    <include><uri>model://sun</uri></include>
+    <include><uri>model:://ground_plane</uri></include>
+
+    <!-- === FENCES === -->
+    <include><uri>model://fence</uri><name>fence_north</name><pose>0 10 0 0 0 0</pose></include>
+    <include><uri>model://fence</uri><name>fence_south</name><pose>0 -10 0 0 0 0</pose></include>
+    <include><uri>model://fence</uri><name>fence_east</name><pose>10 0 0 0 0 1.5708</pose></include>
+    <include><uri>model://fence</uri><name>fence_west</name><pose>-10 0 0 0 0 1.5708</pose></include>
+
+    <!-- === TREES === -->
+    <include><uri>model://tree</uri><name>one</name><pose>5 5 0 0 0 0</pose></include>
+    <include><uri>model://tree</uri><name>two</name><pose>-4 6 0 0 0 0</pose></include>
+    <include><uri>model://tree</uri><name>three</name><pose>8 -7 0 0 0 0</pose></include>
+
+    <!-- === ROCKS === -->
+    <include><uri>model://rock</uri><name>four</name><pose>3 2 0 0 0 0</pose></include>
+    <include><uri>model://rock</uri><name>five</name><pose>-2 -3 0 0 0 0</pose></include>
+
+    <!-- === CROP ROW === -->
+    <model name="crop_row">
+      <static>true</static>
+      <pose>-10 -5 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="col">
+          <geometry><box><size>12 0.4 0.6</size></box></geometry>
+        </collision>
+        <visual name="vis">
+          <geometry><box><size>12 0.4 0.6</size></box></geometry>
+          <material><diffuse>0.1 0.7 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
